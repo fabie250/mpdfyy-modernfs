@@ -1239,7 +1239,7 @@ function bind() {
     $('#siteTitle').textContent = title;
     $$('[data-site-title]').forEach(el => el.textContent = title);
     $('#verText').textContent = cfg.version || '-';
-    $('#footerVersion').textContent = 'v' + (cfg.version || '1.0.0');
+    $('#footerVersion').textContent = 'v' + (cfg.version || '1.0.1');
     const icpLink = $('#icpLink');
     const icpEmpty = $('#icpEmpty');
     const policeLink = $('#policeLink');
