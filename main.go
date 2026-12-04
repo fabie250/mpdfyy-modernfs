@@ -18,7 +18,7 @@ import (
 //go:embed assets/*
 var assetsFS embed.FS
 
-const version = "1.0.0"
+const version = "1.0.1"
 
 type accessLog struct {
 	mu   sync.Mutex
