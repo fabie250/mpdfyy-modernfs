@@ -184,7 +184,7 @@ button{cursor:pointer}
 }
 .scope:hover{background:var(--surface-3);color:var(--txt)}
 .scope.active{background:var(--accent-soft);color:var(--accent-ink);font-weight:600}
-.top-actions{display:flex;align-items:center;gap:10px;flex:none;margin-bottom:2px}
+.top-actions{display:flex;align-items:center;gap:10px;flex:none;margin-left:auto;margin-bottom:2px}
 .userbtn{
   display:flex;align-items:center;gap:9px;background:var(--surface);border:1px solid var(--line);
   border-radius:999px;padding:5px 15px 5px 5px;box-shadow:var(--shadow-soft);
